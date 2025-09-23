@@ -24,7 +24,7 @@ pip install -r requirements.txt
 
 ## Dataset
 
-dataset used in this project can be find in the data folder containing two sheets test adn train
+dataset used in this project can be find in the data folder containing two sheets test and train
 
 ## Preprocessing
 
@@ -220,6 +220,7 @@ tokenizer = AutoTokenizer.from_pretrained(model_name)
 model = AutoModelForCausalLM.from_pretrained(model_name)
 ```
 
+```
 The model achieved (micro-average)
 Precision: 0.5290
 Recall:    0.8021
@@ -232,5 +233,5 @@ Precision: 0.5566
 Recall:    0.8024
 F1-Score:  0.6573
 on test dataset
-
+```
 the full inferenced data saved in data\inferenced_data.xlsx
